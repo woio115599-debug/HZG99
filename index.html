@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HZG Expat Home Academy | Premium In-Home English Lessons</title>
+  <meta name="description" content="Premium in-home English tutors for international families in Hong Kong. Personalized lessons at your home."/>
+  <style>
+    :root {
+      --primary: #0f2b5b;
+      --accent: #e9b923;
+      --light: #f9fafb;
+      --dark: #1e293b;
+      --gray: #5a6b7c;
+    }
+    * { box-sizing: border-box; margin:0; padding:0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: var(--dark);
+      background: var(--light);
+      line-height: 1.75;
+      font-size: 16px;
+    }
+    .container { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
+    header {
+      background: var(--primary);
+      color: white;
+      padding: 1.2rem 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .hero {
+      background: linear-gradient(rgba(15,43,91,0.7), rgba(15,43,91,0.7)),
+                  url('https://images.unsplash.com/photo-1588075592446-265fd1e6e76f?auto=format&fit=crop&q=80&w=2340') center/cover;
+      color: white;
+      text-align: center;
+      padding: clamp(100px, 20vw, 160px) 16px clamp(80px, 15vw, 120px);
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 8vw, 4rem);
+      margin-bottom: 1rem;
+      letter-spacing: -0.5px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+    }
+    .hero h2 {
+      font-size: clamp(1.2rem, 4.5vw, 1.8rem);
+      font-weight: 400;
+      max-width: 900px;
+      margin: 0 auto 2.5rem;
+      color: var(--accent);
+      text-shadow: 0 1px 5px rgba(0,0,0,0.6);
+      line-height: 1.5;
+    }
+    .btn {
+      display: inline-block;
+      padding: clamp(14px, 4vw, 18px) clamp(32px, 7vw, 48px);
+      margin: 12px;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: all 0.35s ease;
+      font-size: clamp(1.05rem, 3.8vw, 1.15rem);
+      cursor: pointer;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #0f2b5b;
+      box-shadow: 0 6px 20px rgba(233,185,35,0.3);
+    }
+    .btn-primary:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(233,185,35,0.45);
+    }
+    .btn-outline {
+      border: 2px solid white;
+      color: white;
+    }
+    .btn-outline:hover {
+      background: rgba(255,255,255,0.15);
+    }
+    section { padding: clamp(60px, 12vw, 100px) 0; }
+    h2 {
+      text-align: center;
+      font-size: clamp(2rem, 5.5vw, 2.8rem);
+      margin-bottom: 2.5rem;
+      color: var(--primary);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: clamp(24px, 5vw, 40px);
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: clamp(24px, 5vw, 32px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+      transition: all 0.4s ease;
+      text-align: center;
+      min-height: 300px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 45px rgba(15,43,91,0.12);
+    }
+    .card .flag {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+    .card h3 {
+      font-size: clamp(1.3rem, 4vw, 1.5rem);
+      margin-bottom: 0.8rem;
+      color: var(--primary);
+    }
+    .card .rating {
+      color: var(--accent);
+      font-size: clamp(1rem, 3.5vw, 1.1rem);
+      margin: 0.6rem 0;
+    }
+    .card p {
+      font-size: clamp(0.95rem, 3.2vw, 1.05rem);
+      color: var(--gray);
+      margin-bottom: 1.2rem;
+    }
+    .cta-section {
+      background: linear-gradient(135deg, var(--primary), #1e3a8a);
+      color: white;
+      text-align: center;
+      padding: clamp(80px, 15vw, 120px) 16px;
+      scroll-margin-top: 80px;
+    }
+    .cta-section h2 { color: white; font-size: clamp(2.2rem, 6vw, 3rem); }
+    .contact-info {
+      font-size: clamp(1.15rem, 4.2vw, 1.4rem);
+      margin: 2.2rem 0 2.5rem;
+      line-height: 1.6;
+    }
+    .telegram-btn {
+      background: #0088cc;
+      color: white;
+      margin: 12px;
+    }
+    .telegram-btn:hover {
+      background: #006699;
+      transform: translateY(-4px);
+    }
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 50px 16px;
+      font-size: 0.95rem;
+    }
+    .disclaimer {
+      max-width: 900px;
+      margin: 2rem auto 1rem;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    @media (max-width: 768px) {
+      body { font-size: 15.5px; }
+      .card { min-height: 280px; padding: 24px 20px; }
+      .card .flag { font-size: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h2>HZG Expat Home Academy</h2>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Premium In-Home English Lessons</h1>
+      <h2>Expert tutors come directly to your home — personalized, immersive English learning designed for your children and family in Hong Kong.</h2>
+      <a href="tel:+85244207406" class="btn btn-primary">Call / WhatsApp +852 4420 7406</a>
+      <a href="#teachers" class="btn btn-outline">Meet Our Tutors</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2>Why Choose In-Home Lessons</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Home Comfort</h3>
+          <p>Lessons in your own space — relaxed, focused, no travel required.</p>
+        </div>
+        <div class="card">
+          <h3>Perfectly Personalized</h3>
+          <p>1-on-1 or siblings. Tailored to age, level, curriculum and goals.</p>
+        </div>
+        <div class="card">
+          <h3>Family-Centered</h3>
+          <p>Parents can observe, receive updates & daily reinforcement tips.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="teachers" style="background:#f8f9fa;">
+    <div class="container">
+      <h2>Our Expert Tutors</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="flag">🇵🇭</div>
+          <h3>Maria Elena Santos</h3>
+          <p class="rating">★★★★★ 5.0 (48)</p>
+          <p>Philippines • TEFL Certified • 6+ years expat families</p>
+          <p>Specialties: Phonics, Reading Fluency, Early Immersion (Ages 4–12)</p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:1rem;">Contact to Book</a>
+        </div>
+        <div class="card">
+          <div class="flag">🇵🇭</div>
+          <h3>Angelica Rose Cruz</h3>
+          <p class="rating">★★★★★ 4.9 (42)</p>
+          <p>Philippines • TESOL • 5+ years young learners</p>
+          <p>Specialties: Conversation, Public Speaking, Confidence Building</p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:1rem;">Contact to Book</a>
+        </div>
+        <div class="card">
+          <div class="flag">🇵🇭</div>
+          <h3>John Paulo Mendoza</h3>
+          <p class="rating">★★★★★ 5.0 (35)</p>
+          <p>Philippines • TEFL • Activity-based teaching</p>
+          <p>Specialties: Sports English, Engaging Boys (Ages 8–14)</p>
+          <a href="#contact" class="btn btn-primary" style="margin-top:1rem;">Contact to Book</a>
+        </div>
+      </div>
+      <p style="text-align:center; margin-top:3rem; color:var(--gray); font-size:1.1rem;">
+        More tutors available — contact us for personalized matching.
+      </p>
+    </div>
+  </section>
+
+  <section class="cta-section" id="contact">
+    <div class="container">
+      <h2>Contact Us to Book or Inquire</h2>
+      <p style="font-size: clamp(1.1rem, 4vw, 1.35rem); max-width:860px; margin:0 auto 2.5rem;">
+        Free consultation • Flexible scheduling • We will match the perfect tutor for your family
+      </p>
+      <div class="contact-info">
+        <p><strong>Phone / WhatsApp:</strong> +852 4420 7406 (@hrpanhr)</p>
+        <p><strong>Email:</strong> HZGHR99@gmail.com</p>
+        <p><strong>Telegram:</strong> <a href="https://t.me/hrpanhr" target="_blank" style="color: #0088cc; text-decoration: underline;">@hrpanhr</a></p>
+      </div>
+      <a href="tel:+85244207406" class="btn btn-primary" style="font-size: clamp(1.1rem, 4vw, 1.35rem); padding:18px 50px;">Call Now</a>
+      <a href="mailto:HZGHR99@gmail.com?subject=Free Consultation / Booking Request" class="btn btn-primary" style="font-size: clamp(1.1rem, 4vw, 1.35rem); padding:18px 50px;">Email Us</a>
+      <a href="https://t.me/hrpanhr" target="_blank" class="btn telegram-btn" style="font-size: clamp(1.1rem, 4vw, 1.35rem); padding:18px 50px;">Join Telegram</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>HZG Expat Home Academy Hong Kong | Premium In-Home English Education for Expat Families</p>
+      <p class="disclaimer">Tutors vetted with police checks & references. Compliant visa guidance available. © 2026 HZG Expat Home Academy.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
